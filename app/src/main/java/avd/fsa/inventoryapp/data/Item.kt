@@ -5,7 +5,7 @@ import androidx.room.PrimaryKey
 
 // todo 5. Create item Entity
 @Entity(tableName = "items")
-class Item(
+data class Item(
     @PrimaryKey(autoGenerate = true)
     val id: Int = 0,
     val name: String,
