@@ -1,9 +1,12 @@
 package avd.fsa.inventoryapp.data
 
-/**
- * Entity data class represents a single row in the database.
- */
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+// todo 5. Create item Entity
+@Entity(tableName = "items")
 class Item(
+    @PrimaryKey(autoGenerate = true)
     val id: Int = 0,
     val name: String,
     val price: Double,
