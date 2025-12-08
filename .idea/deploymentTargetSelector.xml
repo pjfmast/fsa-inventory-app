@@ -17,6 +17,9 @@
       <SelectionState runConfigName="ItemDaoTest (1)">
         <option name="selectionMode" value="DROPDOWN" />
       </SelectionState>
+      <SelectionState runConfigName="daoDeleteItems_deletesAllItemsFromDB()">
+        <option name="selectionMode" value="DROPDOWN" />
+      </SelectionState>
     </selectionStates>
   </component>
 </project>
