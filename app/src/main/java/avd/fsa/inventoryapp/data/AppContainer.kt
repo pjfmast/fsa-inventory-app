@@ -10,7 +10,7 @@ interface AppContainer {
 }
 
 /**
- * todo step 8c. Implement AppContainer class
+ * done step 8c. Implement AppContainer class
  * [AppContainer] implementation that provides instance of [OfflineItemsRepository]
  */
 class AppDataContainer(private val context: Context) : AppContainer {

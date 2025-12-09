@@ -26,7 +26,7 @@ object AppViewModelProvider {
         }
         // Initializer for ItemEntryViewModel
         initializer {
-            // todo step 9b - pass in the repository instance as a parameter
+            // done step 9b - pass in the repository instance as a parameter
             ItemEntryViewModel(inventoryApplication().container.itemsRepository)
         }
 

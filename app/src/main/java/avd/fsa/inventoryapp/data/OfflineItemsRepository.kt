@@ -2,7 +2,7 @@ package avd.fsa.inventoryapp.data
 
 import kotlinx.coroutines.flow.Flow
 
-// todo step 8b. Implement OfflineItemsRepository
+// done step 8b. Implement OfflineItemsRepository
 class OfflineItemsRepository(private val itemDao: ItemDao) : ItemsRepository {
     override fun getAllItemsStream(): Flow<List<Item>> = itemDao.getAllItems()
 

@@ -3,7 +3,7 @@ package avd.fsa.inventoryapp.data
 import kotlinx.coroutines.flow.Flow
 
 /**
- * todo step 8a. Define ItemsRepository
+ * done step 8a. Define ItemsRepository
  * Repository that provides insert, update, delete, and retrieve of [Item] from a given data source.
  */
 interface ItemsRepository {

@@ -18,7 +18,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import java.io.IOException
 
-// todo step 5 Test database
+// done step 5 Test database
 @RunWith(AndroidJUnit4::class)
 class ItemDaoTest {
     private lateinit var itemDao: ItemDao

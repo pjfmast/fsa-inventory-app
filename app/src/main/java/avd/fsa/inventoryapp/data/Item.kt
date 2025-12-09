@@ -3,7 +3,7 @@ package avd.fsa.inventoryapp.data
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 
-// todo 5. Create item Entity
+// done step 5. Create item Entity
 @Entity(tableName = "items")
 data class Item(
     @PrimaryKey(autoGenerate = true)

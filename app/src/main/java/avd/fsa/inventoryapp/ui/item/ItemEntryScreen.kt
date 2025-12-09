@@ -48,7 +48,7 @@ fun ItemEntryScreen(
     canNavigateBack: Boolean = true,
     viewModel: ItemEntryViewModel = viewModel(factory = AppViewModelProvider.Factory)
 ) {
-    // todo step 9c
+    // done step 9c
     val coroutineScope = rememberCoroutineScope()
 
     Scaffold(

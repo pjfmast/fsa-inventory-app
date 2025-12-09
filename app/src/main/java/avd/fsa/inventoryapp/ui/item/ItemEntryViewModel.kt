@@ -11,7 +11,7 @@ import java.text.NumberFormat
 
 /**
  * ViewModel to validate and insert items in the Room database.
- * todo step 9a. add a private default constructor parameter of the type ItemsRepository
+ * done step 9a. add a private default constructor parameter of the type ItemsRepository
  */
 class ItemEntryViewModel(private val itemsRepository: ItemsRepository) : ViewModel() {
 
@@ -36,7 +36,7 @@ class ItemEntryViewModel(private val itemsRepository: ItemsRepository) : ViewMod
         }
     }
 
-    // todo step 9b. add a suspend function to save the item
+    // done step 9b. add a suspend function to save the item
     suspend fun saveItem() {
         if (validateInput()) {
             itemsRepository.insertItem(itemUiState.itemDetails.toItem())
